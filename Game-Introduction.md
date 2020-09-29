@@ -1,2 +1,2 @@
 # Overview
-Snake Game is an arcade game where a player control a snake on a bordered plane. There is an item randomly spawned in the plane. Player should directing the snake to the item to make it grow longer. The item will randomly spawn in a new position each time the snake eats it. The player loses when the snake hit into the border or its tails.
+Snake Game is an arcade game where a player control a snake on a bordered plane. The snake leaves a trail behind as it moves, means that the snake grows longer as it moves. The player loses when the snake hit into the trail or its tails.
