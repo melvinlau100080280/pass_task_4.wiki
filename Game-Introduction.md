@@ -1,2 +1,2 @@
 # Overview
-Snake Game is an arcade game where a player control a snake on a bordered plane. The snake leaves a trail behind as it moves, means that the snake grows longer as it moves. The player loses when the snake hit into the trail or its tails.
+>Snake Game is an arcade game where a player control a snake on a bordered plane. The snake leaves a trail behind as it moves, means that the snake grows longer as it moves. The player loses when the snake hit into the trail or its tails.
